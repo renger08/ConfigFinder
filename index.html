@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fa">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Telegram Config Finder</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <!-- <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"> -->
+        <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet"/>
+        <link rel="stylesheet" href="./assets/css/style.css">       
+    </head>
+    <body>
+        <div id="background">
+            <div class="blur-container">
+                <button class="refresh" onclick="loadProxies()">🔄 رندوم جدید</button>
+                <div class="cards">
+                    <div class="card">
+                        <div class="link-box">long Url</div>
+                        <button class="copy-btn"  >کپی لینک</button>
+                    </div>
+                    <div class="card">
+                        <div class="link-box">long Url</div>
+                        <button class="copy-btn"  >کپی لینک</button>
+                    </div>
+                    <div class="card">
+                        <div class="link-box">long Url</div>
+                        <button class="copy-btn"  >کپی لینک</button>
+                    </div>
+                    <div class="card">
+                        <div class="link-box">long Url</div>
+                        <button class="copy-btn"  >کپی لینک</button>
+                    </div>
+                    <div class="card"><div class="link-box">long Url</div>
+                        <button class="copy-btn"  >کپی لینک</button>
+                    </div>
+                    <div class="card">
+                        <div class="link-box">long Url</div>
+                        <button class="copy-btn"  >کپی لینک</button>
+                    </div>
+                    <div class="card">
+                        <div class="link-box">long Url</div>
+                        <button class="copy-btn"  >کپی لینک</button>
+                    </div>
+                    <div class="card">
+                        <div class="link-box">long Url</div>
+                        <button class="copy-btn"  >کپی لینک</button>
+                    </div>
+                    <div class="card">
+                        <div class="link-box">long Url</div>
+                        <button class="copy-btn"  >کپی لینک</button>
+                    </div>
+                </div>
+                <div class="footer">
+                    <p class="text">ساخته شده با ❤️ توسط Renger08 برای دسترسی آزاد</p>
+                </div>
+            </div>
+        </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.11/clipboard.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/clipboard.js"></script>
+    </body>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.halo.min.js"></script>
+    <script>
+        VANTA.HALO({
+            el: "#background",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            // waveHeight: 20,
+            // shininess: 50,
+            // waveSpeed: 1.5,
+            // zoom: 0.75
+        })
+    </script>
+</html>
